@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/richomeless/Dialer/compare/v1.0.0...v1.0.1) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* use invoke-static/range for onCallAdded hook ([6a0ac0f](https://github.com/richomeless/Dialer/commit/6a0ac0ff961c45df9a68bd015f991d9d9561a596))
+
 ## 1.0.0 (2026-12-08)
 
 ### ✨ New Features
