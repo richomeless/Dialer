@@ -68,11 +68,11 @@ val dialerAutoUnblockMicPatch = patch(
         // p0 = this (InCallServiceImpl, which extends android.telecom.InCallService).
         CallAddedFingerprint.method.addInstructions(
             0,
-            "invoke-static {p0}, $MIC_CLASS->onCallAdded(Landroid/telecom/InCallService;)V"
+            "invoke-static/range {p0 .. p0}, $MIC_CLASS->onCallAdded(Landroid/telecom/InCallService;)V"
         )
         CallRemovedFingerprint.method.addInstructions(
             0,
-            "invoke-static {p0}, $MIC_CLASS->onCallRemoved(Landroid/telecom/InCallService;)V"
+            "invoke-static/range {p0 .. p0}, $MIC_CLASS->onCallRemoved(Landroid/telecom/InCallService;)V"
         )
     }
 }
